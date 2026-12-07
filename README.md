@@ -5,7 +5,7 @@
 This project is a hands-on exploration of combining computer code with classic physics concepts. The entire physics engine (collision detection, impulse resolution, constraints, and integrators) is implemented from the ground up, with zero external physics libraries. React is used exclusively for the UI toolbar and HUD, while the Canvas handles high-performance rendering at 60fps.
 
 > [!WARNING]
-> This project is **under development**, so some of the concepts might be changed during development.
+> This project **deffered**, so some of the concepts might be changed during development.
 
 ---
 
